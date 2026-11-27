@@ -9,7 +9,7 @@
 
 AI now writes a growing share of the code. The decisions, and what follows from them, still belong to engineering leaders. CodeStrata builds tools that give those leaders evidence from the code itself: what the system does, what each AI agent is allowed to do, what changed, and what is still open.
 
-We exist for three jobs:
+These are the use cases we are actively working on:
 
 <table>
   <tr>
@@ -21,8 +21,8 @@ We exist for three jobs:
     <td>Know your codebase, and carry each decision forward to the next review</td>
   </tr>
   <tr>
-    <td><strong><a href="#modernization-from-legacy-source-to-what-you-rebuild">Modernization</a></strong></td>
-    <td>Turn a legacy system into requirements and business rules you can rebuild from</td>
+    <td><strong><a href="#modernization-understand-a-legacy-system-before-you-change-it">Modernization</a></strong></td>
+    <td>Understand a legacy system before you change it, and check each step of the move</td>
   </tr>
 </table>
 
@@ -31,7 +31,6 @@ We exist for three jobs:
 When agents write and change code, a leader needs to know what each agent can do, and how every one of its tool calls is controlled.
 
 - **AI-DLC control-plane assessment** *(in preview)*. It reads every Claude Code configuration surface on a machine: managed policy, settings, `CLAUDE.md` and rules, subagents, skills, hooks, MCP servers, plugins, the sandbox and CI workflows. It works out how each agent's tool calls are actually controlled, and scores four maturity dimensions: agent inventory and ownership, least privilege, enforced guardrails, and audit and traceability. Evidence is tagged against the NIST AI RMF. No model, no network, and nothing is executed.
-- **[Reframe](https://github.com/CodeStrata/reframe)** ends in an AI-DLC package: final specifications and golden datasets that an AI-driven build starts from.
 
 The assessment is the first step of a CodeStrata engagement. [Talk to us](https://codestrata.ai/) to run it on your team.
 
@@ -46,11 +45,11 @@ Code changes faster than reviewers can rediscover why it matters. CodeStrata kee
 
 [Get started](https://docs.codestrata.ai/getting-started/) · [Documentation](https://docs.codestrata.ai/) · [Sample report](https://codestrata.ai/assets/evidence/community-v010-sample-report.html)
 
-## Modernization: from legacy source to what you rebuild
+## Modernization: understand a legacy system before you change it
 
-- **[Reframe](https://github.com/CodeStrata/reframe)**, open source under MIT. It assesses one snapshot of a legacy codebase with Claude's code-modernization plugin, and with AWS Transform alongside it if you choose. It checks every rule the two describe differently against the source code itself, and produces reviewed requirements, business rules, modern screens and a design to build from. Tested end to end on mainframe COBOL and CICS, with 91% of sampled rules confirmed correct in its accuracy audit.
+Most legacy systems hold business rules that nobody wrote down. Before a team rewrites, replatforms or rebuilds, it needs to know what the system really does, and afterwards, whether the new system still does it.
 
-[Example output: CardDemo](https://codestrata.github.io/reframe/) · [Quick start](https://github.com/CodeStrata/reframe#quick-start) · [How it works](https://github.com/CodeStrata/reframe#how-it-works)
+CodeStrata is working on modernization as an active use case: establishing a system's current state from its code, capturing its business rules and requirements in a form business experts can review, agreeing the target, and reassessing as the changes land. [Reframe](https://github.com/CodeStrata/reframe), an open-source tool that turns legacy source into reviewed requirements and business rules, is one small part of that work.
 
 ---
 
