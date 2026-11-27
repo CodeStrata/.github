@@ -23,17 +23,17 @@ These are the use cases we are actively working on:
   <tr>
     <td><strong><a href="#ai-dlc-govern-how-ai-builds-your-software">AI-DLC</a></strong></td>
     <td>Run an AI-driven development lifecycle you can govern and audit</td>
-    <td><img src="https://img.shields.io/badge/status-in%20preview-0B3F3F?style=flat-square&labelColor=89F537" alt="Status: in preview"></td>
+    <td><img src="https://img.shields.io/badge/-in%20preview-89F537?style=flat-square" alt="Status: in preview"></td>
   </tr>
   <tr>
     <td><strong><a href="#engineering-intelligence-reviews-that-build-on-what-you-learned">Engineering Intelligence</a></strong></td>
     <td>Know your codebase, and carry each decision forward to the next review</td>
-    <td><img src="https://img.shields.io/badge/status-available%20today-0B3F3F?style=flat-square&labelColor=89F537" alt="Status: available today"></td>
+    <td><img src="https://img.shields.io/badge/-available%20today-89F537?style=flat-square" alt="Status: available today"></td>
   </tr>
   <tr>
     <td><strong><a href="#modernization-understand-a-legacy-system-before-you-change-it">Modernization</a></strong></td>
     <td>Understand a legacy system before you change it, and check each step of the move</td>
-    <td><img src="https://img.shields.io/badge/status-active%20work-0B3F3F?style=flat-square&labelColor=89F537" alt="Status: active work"></td>
+    <td><img src="https://img.shields.io/badge/-active%20work-89F537?style=flat-square" alt="Status: active work"></td>
   </tr>
 </table>
 
