@@ -63,7 +63,7 @@ Code changes faster than reviewers can rediscover why it matters. CodeStrata kee
 
 Most legacy systems hold business rules that nobody wrote down. Before a team rewrites, replatforms or rebuilds, it needs to know what the system really does, and afterwards, whether the new system still does it.
 
-CodeStrata is working on modernization as an active use case: establishing a system's current state from its code, capturing its business rules and requirements in a form business experts can review, agreeing the target, and reassessing as the changes land. [Reframe](https://github.com/CodeStrata/reframe), an open-source tool that turns legacy source into reviewed requirements and business rules, is one small part of that work.
+CodeStrata is working on modernization as an active use case: establishing a system's current state from its code, capturing its business rules and requirements in a form business experts can review, agreeing the target, and reassessing as the changes land.
 
 ---
 
