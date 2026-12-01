@@ -28,10 +28,6 @@ These are the use cases we are actively working on:
     <td><strong><a href="#engineering-intelligence-reviews-that-build-on-what-you-learned">Engineering Intelligence</a></strong><br><img src="https://img.shields.io/badge/-available%20today-89F537?style=flat-square" alt="Status: available today"></td>
     <td>Know your codebase, and carry each decision forward to the next review</td>
   </tr>
-  <tr>
-    <td><strong><a href="#modernization-understand-a-legacy-system-before-you-change-it">Modernization</a></strong><br><img src="https://img.shields.io/badge/-active%20work-89F537?style=flat-square" alt="Status: active work"></td>
-    <td>Understand a legacy system before you change it, and check each step of the move</td>
-  </tr>
 </table>
 
 ## AI-DLC: govern how AI builds your software
@@ -56,14 +52,6 @@ Code changes faster than reviewers can rediscover why it matters. CodeStrata kee
 - **CodeStrata Platform** *(in development)*. An engineering knowledge graph, answers grounded in your repositories, and portfolio Engineering Intelligence Reports across many assessments.
 
 [Get started](https://docs.codestrata.ai/getting-started/) · [Documentation](https://docs.codestrata.ai/) · [Sample report](https://codestrata.ai/assets/evidence/community-v010-sample-report.html)
-
-## Modernization: understand a legacy system before you change it
-
-<img src="https://img.shields.io/badge/first%20focus-mainframe%20COBOL%20%C2%B7%20CICS-0B3F3F?style=flat-square&labelColor=89F537" alt="First focus: mainframe COBOL and CICS"> <img src="https://img.shields.io/badge/output-business%20rules%20%2B%20requirements-0B3F3F?style=flat-square&labelColor=89F537" alt="Output: business rules and requirements">
-
-Most legacy systems hold business rules that nobody wrote down. Before a team rewrites, replatforms or rebuilds, it needs to know what the system really does, and afterwards, whether the new system still does it.
-
-CodeStrata is working on modernization as an active use case: establishing a system's current state from its code, capturing its business rules and requirements in a form business experts can review, agreeing the target, and reassessing as the changes land. [Reframe](https://github.com/CodeStrata/reframe), an open-source tool that turns legacy source into reviewed requirements and business rules, is one small part of that work.
 
 ---
 
